@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Game đoán từ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+<h2>👤 Người chơi: <span id="playerName"></span></h2>
+
+<h1>🧠 Game Đoán Từ</h1>
+
+<p id="hint"></p>
+
+<h2 id="scrambled-word"></h2>
+
+<input type="text" id="answer" placeholder="Nhập từ">
+
+<button onclick="checkAnswer()">Kiểm tra</button>
+
+<p id="message"></p>
+
+<div class="info">
+
+<p>⏱ Thời gian: <span id="time">15</span></p>
+<p>⭐ Điểm: <span id="score">0</span></p>
+<p>❤️ Mạng: <span id="life">3</span></p>
+
+</div>
+
+</div>
+
+<div id="ranking" class="ranking">
+
+<h2>🏆 BẢNG XẾP HẠNG</h2>
+
+<ul id="rankList"></ul>
+
+<p class="myScore">⭐ Điểm của bạn: <span id="finalScore"></span></p>
+
+<button onclick="logout()">🚪 Đăng xuất</button>
+
+</div>
+<audio id="correctSound" src="sounds/dragon-studio-correct-472358.mp3"></audio>
+<audio id="wrongSound" src="sounds/universfield-wrong-answer-129254.mp3"></audio>
+<script src="script.js"></script>
+<script src="login+dky.JS"></script>
+
+</body>
+</html>
